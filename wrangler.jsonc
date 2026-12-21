@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sculkward-telegram-bot",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "vars": {
+    "SCULKWARD_API_URL": "https://sculkward.com",
+    "MODERATION_ACTION": "delete_warn",
+    "CHECK_HARM": "true",
+    "USE_SERVER_FLAGS": "true",
+    "HARM_THRESHOLD": "0.6",
+    "CHECK_ADS": "true",
+    "AD_THRESHOLD": "0.7",
+    "MUTE_DURATION_SEC": "3600",
+    "WARN_AUTO_DELETE_SEC": "15",
+    "IGNORE_ADMINS": "true",
+    "MODERATE_EDITED": "true",
+    "MODERATE_CAPTIONS": "true",
+    "MODERATE_CHANNEL_COMMENTS": "true",
+    "ALLOWED_CHAT_IDS": "",
+    "BOT_LANG": "ru"
+  }
+}

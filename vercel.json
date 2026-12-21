@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/", "destination": "/api/index?__sw_route=/" },
+    { "source": "/health", "destination": "/api/index?__sw_route=/health" },
+    { "source": "/setup", "destination": "/api/index?__sw_route=/setup" },
+    { "source": "/webhook", "destination": "/api/index?__sw_route=/webhook" }
+  ]
+}
